@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+*.zip
+
+# Local preferences and sample vaults stay out of the distribution.
+preferences.md
+.config/
+.obsidian/
+*.su-daily-note.lock/
+notes/
+tasks/
